@@ -1,0 +1,36 @@
+.employee-container {
+  font-family: Arial, sans-serif;
+  background-color: #e3f2fd;
+  min-height: 100vh;
+  padding: 30px;
+  text-align: center;
+  color: #123456;
+}
+
+.employee-container h1 {
+  color: #1565c0;
+  margin-bottom: 30px;
+}
+
+.employee-card {
+  background-color: white;
+  width: 80%;
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px #b0c4de;
+  text-align: left;
+}
+
+.employee-card h2 {
+  color: #1976d2;
+}
+
+.employee-card h3 {
+  color: #333333;
+}
+
+.employee-card hr {
+  border: 1px solid #90caf9;
+}
